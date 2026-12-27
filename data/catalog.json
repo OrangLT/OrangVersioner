@@ -1,0 +1,103 @@
+{
+  "site": {
+    "name": "OrangVersioner",
+    "color": "#1d6ff2",
+    "url": "https://oranglt.github.io/OrangVersioner",
+    "repository": "https://github.com/OrangLT/OrangVersioner"
+  },
+  "projects": [
+    {
+      "name": "antennapod",
+      "title": "AntennaPod",
+      "summary": "Podcast manager for Android",
+      "homepage": "https://antennapod.org",
+      "repository": "https://github.com/AntennaPod/AntennaPod",
+      "sources": {
+        "github": "AntennaPod/AntennaPod",
+        "fdroid": "de.danoeh.antennapod",
+        "play": "de.danoeh.antennapod"
+      }
+    },
+    {
+      "name": "bun",
+      "title": "Bun",
+      "summary": "JavaScript runtime, bundler and package manager",
+      "homepage": "https://bun.sh",
+      "repository": "https://github.com/oven-sh/bun",
+      "sources": {
+        "github": "oven-sh/bun",
+        "aur": [
+          "bun-bin"
+        ],
+        "homebrew": {
+          "tap": "oven-sh/homebrew-bun",
+          "formula": [
+            "bun"
+          ]
+        }
+      }
+    },
+    {
+      "name": "fish",
+      "title": "fish",
+      "summary": "Command line shell with suggestions and highlighting",
+      "homepage": "https://fishshell.com",
+      "repository": "https://github.com/fish-shell/fish-shell",
+      "sources": {
+        "github": "fish-shell/fish-shell",
+        "aur": [
+          "fish-git"
+        ],
+        "ppa": "fish-shell/release-4"
+      }
+    },
+    {
+      "name": "lazygit",
+      "title": "lazygit",
+      "summary": "Terminal interface for git",
+      "homepage": "https://github.com/jesseduffield/lazygit",
+      "repository": "https://github.com/jesseduffield/lazygit",
+      "sources": {
+        "github": "jesseduffield/lazygit",
+        "aur": [
+          "lazygit-git"
+        ],
+        "vaur": [
+          "lazygit-git"
+        ],
+        "copr": "dejan/lazygit"
+      }
+    },
+    {
+      "name": "signal-desktop",
+      "title": "Signal Desktop",
+      "summary": "Private messenger for the desktop",
+      "homepage": "https://signal.org",
+      "repository": "https://github.com/signalapp/Signal-Desktop",
+      "sources": {
+        "github": "signalapp/Signal-Desktop",
+        "feed": {
+          "site": "https://updates.signal.org",
+          "channels": {
+            "Linux": "https://updates.signal.org/desktop/latest-linux.yml",
+            "macOS": "https://updates.signal.org/desktop/latest-mac.yml",
+            "Windows": "https://updates.signal.org/desktop/latest.yml"
+          }
+        }
+      }
+    },
+    {
+      "name": "starlight",
+      "title": "Starlight",
+      "summary": "Documentation theme for Astro",
+      "homepage": "https://starlight.astro.build",
+      "repository": "https://github.com/withastro/starlight",
+      "sources": {
+        "source": {
+          "repository": "withastro/starlight",
+          "file": "packages/starlight/package.json"
+        }
+      }
+    }
+  ]
+}

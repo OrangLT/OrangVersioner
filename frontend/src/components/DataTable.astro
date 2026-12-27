@@ -1,0 +1,13 @@
+---
+interface Props {
+  label: string
+  class: string
+}
+const { label, class: name } = Astro.props
+---
+<div class="table-wrapper" role="region" aria-label={label} tabindex="0">
+  <table class:list={['table', 'table-striped', name]}>
+    <thead><tr><slot name="head" /></tr></thead>
+    <tbody><slot /></tbody>
+  </table>
+</div>

@@ -1,0 +1,47 @@
+---
+import ChangeText from '../../../components/ChangeText.astro'
+import DataTable from '../../../components/DataTable.astro'
+import Day from '../../../components/Day.astro'
+import ProjectLayout from '../../../layouts/ProjectLayout.astro'
+import { groupChanges, projectPaths, type Project } from '../../../lib/data'
+export const getStaticPaths = projectPaths
+interface Props {project: Project}
+const { project } = Astro.props
+// github shown by releases
+const changes = groupChanges(project.events.filter((event) => event.repo !== 'github'))
+// mix changes and releases
+const entries = [
+  ...changes.map((change) => ({ at: change.at, change })),
+  ...project.releases.map((release) => ({ at: release.publishedAt, release })),
+].sort((a, b) => b.at.localeCompare(a.at))
+---
+
+<ProjectLayout project={project} tab="History" description={`Release and packaging history of ${project.title}`}>
+  <DataTable label="History" class="history-table">
+    <Fragment slot="head">
+      <th scope="col">Date</th>
+      <th scope="col">Repository</th>
+      <th scope="col">Version</th>
+    </Fragment>
+    {
+      entries.map((entry) => (
+        <tr>
+          <td class="date"><Day at={entry.at} /></td>
+          {'release' in entry ? (
+            <>
+              <td>GitHub Releases</td>
+              <td>
+                <a href={entry.release.url}>{entry.release.title}</a> {entry.release.prerelease && <small>prerelease</small>}
+              </td>
+            </>
+          ) : (
+            <>
+              <td>{entry.change.repositories.join(', ')}</td>
+              <td><ChangeText from={entry.change.from} to={entry.change.to} /></td>
+            </>
+          )}
+        </tr>
+      ))
+    }
+  </DataTable>
+</ProjectLayout>

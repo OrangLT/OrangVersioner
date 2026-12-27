@@ -1,0 +1,66 @@
+---
+import AppIcon from '../components/AppIcon.astro'
+import DataTable from '../components/DataTable.astro'
+import Day from '../components/Day.astro'
+import Version from '../components/Version.astro'
+import Layout from '../layouts/Layout.astro'
+import { projects } from '../lib/data'
+import { link } from '../lib/url'
+const entries = projects.flatMap((project) => project.packages.map((pkg) => ({ project, pkg })))
+// one group per repo
+const groups = [...Map.groupBy(entries, ({ pkg }) => pkg.repoName)].sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true, sensitivity: 'base' }),)
+const failures = projects.flatMap((project) => project.failures)
+---
+
+<Layout title="Repositories" description="Every repository and the packages it has" path="/repositories" section="Repositories">
+  <div class="page-header">
+    <div>
+      <h1>Repositories</h1>
+      <p class="lede">Every repository and the packages it has.</p>
+    </div>
+  </div>
+  <DataTable label="Repositories" class="repositories-table">
+    <Fragment slot="head">
+      <th scope="col">Repository</th>
+      <th scope="col">Project</th>
+      <th scope="col">Package name</th>
+      <th scope="col">Version</th>
+      <th scope="col">Updated</th>
+    </Fragment>
+    {
+      groups.map(([name, group]) =>
+        group.map(({ project, pkg }, index) => (
+          <tr>
+            {index === 0 && (
+              <th scope="rowgroup" rowspan={group.length}>
+                {name}
+                <small>{group.length === 1 ? '1 package' : `${group.length} packages`}</small>
+              </th>
+            )}
+            <td>
+              <a class="app" href={link(`/project/${project.name}/versions`)}>
+                <AppIcon name={project.name} title={project.title} size={28} />
+                {project.title}
+              </a>
+            </td>
+            <td><a href={pkg.url}>{pkg.name}</a></td>
+            <td><Version status={pkg.status} version={pkg.version} url={pkg.url} /></td>
+            <td class="date">{pkg.updatedAt ? <Day at={pkg.updatedAt} /> : '-'}</td>
+          </tr>
+        )),
+      )
+    }
+  </DataTable>
+  {
+    failures.length > 0 && (
+      <>
+        <h2>Failed checks</h2>
+        <ul>
+          {failures.map((failure) => (
+            <li>{failure.project}, {failure.source}: {failure.error}</li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+</Layout>

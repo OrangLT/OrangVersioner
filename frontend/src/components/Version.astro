@@ -1,0 +1,18 @@
+---
+import type { Status } from '../lib/data'
+interface Props {
+  status: Status
+  version: string
+  url?: string
+}
+const titles: Record<Status, string> = {
+  newest: 'newest version',
+  unique: 'only available in one repository',
+  devel: 'development version',
+  outdated: 'outdated version',
+  legacy: 'legacy version',
+  rolling: 'rolling version',
+}
+const { status, version, url } = Astro.props
+---
+<span class:list={['version', `version-${status}`]} title={titles[status]}>{url ? <a href={url}>{version}</a> : version}</span>

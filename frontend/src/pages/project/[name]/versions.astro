@@ -1,0 +1,40 @@
+---
+import DataTable from '../../../components/DataTable.astro'
+import Maintainers from '../../../components/Maintainers.astro'
+import Version from '../../../components/Version.astro'
+import ProjectLayout from '../../../layouts/ProjectLayout.astro'
+import { projectPaths, type Project } from '../../../lib/data'
+export const getStaticPaths = projectPaths
+interface Props {project: Project}
+const { project } = Astro.props
+const { packages } = project
+// id only once
+const isFirst = (index: number) => packages[index - 1]?.repo !== packages[index]?.repo
+---
+
+<ProjectLayout project={project} tab="Versions" description={`List of package versions for ${project.title} in all repositories`}>
+  <p><strong>{packages.length}</strong> package(s) known</p>
+  <DataTable label="Package versions" class="versions-table">
+    <Fragment slot="head">
+      <th scope="col" class="text-end">Repository</th>
+      <th scope="col" class="text-center">Package name</th>
+      <th scope="col" class="text-center">Version</th>
+      <th scope="col" class="text-center">Category</th>
+      <th scope="col">Maintainer(s)</th>
+    </Fragment>
+    {
+      packages.map((pkg, index) => (
+        <tr id={isFirst(index) ? pkg.repo : undefined}>
+          <th scope="row" class="text-end">
+            <a href={pkg.repoUrl}>{pkg.repoName}</a>
+            {pkg.section && <small>{pkg.section}</small>}
+          </th>
+          <td class="text-center"><a href={pkg.url}>{pkg.name}</a></td>
+          <td class="text-center"><Version status={pkg.status} version={pkg.version} url={pkg.url} /></td>
+          <td class="text-center">{pkg.category ?? '-'}</td>
+          <td><Maintainers people={pkg.maintainers} /></td>
+        </tr>
+      ))
+    }
+  </DataTable>
+</ProjectLayout>

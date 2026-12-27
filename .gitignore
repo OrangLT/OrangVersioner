@@ -1,0 +1,9 @@
+target/
+data/check.json
+data/site.json
+other/runner/.env
+frontend/.astro/
+frontend/dist/
+frontend/node_modules/
+frontend/public/api/
+frontend/public/badge/

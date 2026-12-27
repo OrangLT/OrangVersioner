@@ -1,0 +1,12 @@
+---
+import { checkedAt, site } from '../lib/data'
+const repository = new URL(site.repository).pathname.slice(1)
+---
+<footer class="site-footer">
+  <div class="container">
+    <p>
+      {checkedAt ? <>Last checked <time datetime={checkedAt}>{checkedAt.slice(0, 16).replace('T', ' ')} UTC</time></> : 'Not checked yet'}
+    </p>
+    <p>GitHub: <a href={site.repository}>{repository}</a></p>
+  </div>
+</footer>

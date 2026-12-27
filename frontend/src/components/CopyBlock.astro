@@ -1,0 +1,15 @@
+---
+interface Props {
+  id: string
+  text: string
+  label: string
+}
+const { id, text, label } = Astro.props
+---
+<div class="copyable">
+  <pre><code id={id} set:text={text} /></pre>
+  <span class="copy">
+    <button type="button" class="btn" data-copy={id} aria-label={`Copy ${label}`}>Copy</button>
+    <span class="copy-status" role="status"></span>
+  </span>
+</div>

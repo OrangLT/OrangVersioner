@@ -1,0 +1,63 @@
+---
+import CopyBlock from '../../../components/CopyBlock.astro'
+import Day from '../../../components/Day.astro'
+import Maintainers from '../../../components/Maintainers.astro'
+import Version from '../../../components/Version.astro'
+import ProjectLayout from '../../../layouts/ProjectLayout.astro'
+import { projectPaths, unique, type Package, type Project } from '../../../lib/data'
+export const getStaticPaths = projectPaths
+interface Props {project: Project}
+const { project } = Astro.props
+// same package, many releases
+const keyOf = (pkg: Package) => [pkg.channel, pkg.name, pkg.source === 'homebrew' ? pkg.section : ''].join('|')
+
+// arches and failed builds
+const details = (pkg: Package) =>
+  [pkg.arches.join(', '), pkg.failedArches.length ? `${pkg.failedArches.join(', ')} build failed` : '']
+    .filter(Boolean)
+    .join('; ')
+
+const groups = [...Map.groupBy(project.packages, keyOf).values()].flatMap((packages) => {
+  const [first] = packages
+  if (!first) return []
+  return {
+    first,
+    packages,
+    channel: first.source === 'homebrew' ? `${first.channel} ${first.section}` : first.channel,
+    versions: unique(packages.map((pkg) => pkg.origVersion)).join(', '),
+    updated: unique(packages.map((pkg) => pkg.updatedAt)).at(-1),
+    licenses: unique(packages.flatMap((pkg) => pkg.licenses)).join(', '),
+  }
+})
+---
+
+<ProjectLayout project={project} tab="Packages" description={`How to install ${project.title} from every repository that has it`}>
+  {
+    groups.map(({ first, packages, channel, versions, updated, licenses }, index) => (
+      <section class="panel">
+        <h2>
+          <a href={first.url}>{first.name}</a> <small>{channel}</small>
+          {packages.length === 1 && <Version status={first.status} version={first.version} url={first.url} />}
+        </h2>
+        {first.summary && <p>{first.summary}</p>}
+        {packages.length > 1 && (
+          <ul class="version-list">
+            {packages.map((pkg) => (
+              <li>
+                <Version status={pkg.status} version={pkg.version} url={pkg.url} /> {pkg.repoName} <small>{details(pkg)}</small>
+              </li>
+            ))}
+          </ul>
+        )}
+        <dl>
+          <div><dt>Package version</dt><dd>{versions}</dd></div>
+          {updated && <div><dt>Updated</dt><dd><Day at={updated} /></dd></div>}
+          {licenses && <div><dt>License</dt><dd>{licenses}</dd></div>}
+          {first.maintainers.length > 0 && <div><dt>Maintainers</dt><dd><Maintainers people={first.maintainers} /></dd></div>}
+          {first.source === 'github' && first.section && <div><dt>Files</dt><dd>{first.section}</dd></div>}
+        </dl>
+        {first.install && <CopyBlock id={`install-${index}`} text={first.install} label={`install command for ${first.name} from ${channel}`} />}
+      </section>
+    ))
+  }
+</ProjectLayout>

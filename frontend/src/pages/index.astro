@@ -1,0 +1,82 @@
+---
+import AppIcon from '../components/AppIcon.astro'
+import ChangeText from '../components/ChangeText.astro'
+import DataTable from '../components/DataTable.astro'
+import Day from '../components/Day.astro'
+import Version from '../components/Version.astro'
+import Layout from '../layouts/Layout.astro'
+import { groupChanges, projects, site } from '../lib/data'
+import { link } from '../lib/url'
+const rows = projects.map((project) => {
+  const total = project.repositories.length
+  const outdated = project.repositories.filter(({ status }) => status === 'outdated').length
+  return {
+    project,
+    total,
+    outdated,
+    current: total - outdated,
+    status: total === 1 ? ('unique' as const) : ('newest' as const),
+    href: link(`/project/${project.name}/versions`),
+  }
+})
+
+const titles = new Map(projects.map(({ name, title }) => [name, title]))
+// all projects together
+const events = projects.flatMap((project) => project.events).sort((a, b) => b.at.localeCompare(a.at))
+const changes = groupChanges(events).slice(0, 10)
+---
+<Layout title={site.name} description="Packaging status of every project in all repositories" path="/" section="Projects">
+  <div class="page-header">
+    <div>
+      <h1>Projects</h1>
+      <p class="lede">Which version of each project every repository has.</p>
+    </div>
+  </div>
+  <DataTable label="Projects" class="projects-table">
+    <Fragment slot="head">
+      <th scope="col">Project</th>
+      <th scope="col" class="text-center">Newest version</th>
+      <th scope="col" class="text-center">Repositories</th>
+      <th scope="col" class="text-center">Up to date</th>
+      <th scope="col" class="text-center">Outdated</th>
+    </Fragment>
+    {
+      rows.map(({ project, total, outdated, current, status, href }) => (
+        <tr class="row-link">
+          <th scope="row">
+            <div class="app">
+              <AppIcon name={project.name} title={project.title} size={40} />
+              <div>
+                <a href={href}>{project.title}</a>
+                <small>{project.summary}</small>
+              </div>
+            </div>
+          </th>
+          <td class="text-center">{project.newest ? <Version status={status} version={project.newest} url={href} /> : '-'}</td>
+          <td class="text-center">{total}</td>
+          <td class="text-center">{current ? <Version status={status} version={String(current)} /> : '-'}</td>
+          <td class="text-center">{outdated ? <Version status="outdated" version={String(outdated)} /> : '-'}</td>
+        </tr>
+      ))
+    }
+  </DataTable>
+  <h2>Recent changes</h2>
+  <DataTable label="Recent changes" class="history-table">
+    <Fragment slot="head">
+      <th scope="col">Date</th>
+      <th scope="col">Project</th>
+      <th scope="col">Repository</th>
+      <th scope="col">Version</th>
+    </Fragment>
+    {
+      changes.map((change) => (
+        <tr class="row-link">
+          <td class="date"><Day at={change.at} /></td>
+          <td><a href={link(`/project/${change.project}/history`)}>{titles.get(change.project)}</a></td>
+          <td>{change.repositories.join(', ')}</td>
+          <td><ChangeText from={change.from} to={change.to} /></td>
+        </tr>
+      ))
+    }
+  </DataTable>
+</Layout>

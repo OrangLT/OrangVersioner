@@ -1,0 +1,7 @@
+---
+interface Props {
+  at: string
+}
+const { at } = Astro.props
+---
+<time datetime={at}>{at.slice(0, 10)}</time>

@@ -1,0 +1,40 @@
+---
+import type { Project } from '../lib/data'
+import { link } from '../lib/url'
+import AppIcon from '../components/AppIcon.astro'
+import Layout from './Layout.astro'
+interface Props {
+  project: Project
+  tab: 'Versions' | 'Packages' | 'Information' | 'History' | 'Badges'
+  description: string
+}
+const { project, tab, description } = Astro.props
+const tabs = ['Versions', 'Packages', 'Information', 'History', 'Badges']
+const path = (name: string) => `/project/${project.name}/${name.toLowerCase()}`
+---
+<Layout title={`${project.name} ${tab.toLowerCase()}`} description={description} path={path(tab)} section="Projects">
+  <div class="page-header">
+    <AppIcon name={project.name} title={project.title} size={64} />
+    <div>
+      <h1>{project.title}</h1>
+      <p class="lede">{project.summary}</p>
+    </div>
+  </div>
+  <nav class="tabs seam" aria-label="Project">
+      {
+        tabs.map((name) => (
+          <a class:list={[{ active: name === tab }]} href={link(path(name))} aria-current={name === tab ? 'page' : undefined}>
+            {name}
+          </a>
+        ))
+      }
+  </nav>
+  {
+    project.failures.length > 0 && (
+      <p class="notice">
+        The last check of {project.failures.map((failure) => failure.source).join(', ')} failed. Rows from there show the previous result.
+      </p>
+    )
+  }
+  <slot />
+</Layout>

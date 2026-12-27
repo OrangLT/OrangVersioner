@@ -1,0 +1,2810 @@
+{
+  "packages": {
+    "antennapod": [
+      {
+        "source": "fdroid",
+        "channel": "F-Droid",
+        "repo": "fdroid",
+        "repoName": "F-Droid",
+        "repoUrl": "https://f-droid.org",
+        "section": null,
+        "name": "de.danoeh.antennapod",
+        "version": "3.13.0",
+        "origVersion": "3.13.0 (3130095)",
+        "url": "https://f-droid.org/packages/de.danoeh.antennapod",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": null,
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "github",
+        "channel": "GitHub Releases",
+        "repo": "github",
+        "repoName": "GitHub Releases",
+        "repoUrl": "https://github.com/AntennaPod/AntennaPod/releases",
+        "section": null,
+        "name": "AntennaPod",
+        "version": "3.13.0",
+        "origVersion": "3.13.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.13.0",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "AntennaPod",
+            "url": "https://github.com/AntennaPod"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-11-22T14:12:43Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "play",
+        "channel": "Google Play",
+        "repo": "google_play",
+        "repoName": "Google Play",
+        "repoUrl": "https://play.google.com/store/apps",
+        "section": null,
+        "name": "de.danoeh.antennapod",
+        "version": "3.13.0",
+        "origVersion": "3.13.0",
+        "url": "https://play.google.com/store/apps/details?id=de.danoeh.antennapod",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": null,
+        "install": null,
+        "separate": false
+      }
+    ],
+    "bun": [
+      {
+        "source": "aur",
+        "channel": "AUR",
+        "repo": "aur",
+        "repoName": "AUR",
+        "repoUrl": "https://aur.archlinux.org",
+        "section": null,
+        "name": "bun-bin",
+        "version": "1.4.4",
+        "origVersion": "1.4.4-1",
+        "url": "https://aur.archlinux.org/packages/bun-bin",
+        "summary": "All-in-one JavaScript runtime built for speed, with bundler, transpiler, test runner, and package manager. Includes bunx, shell completions and support for baseline CPUs",
+        "category": null,
+        "licenses": [
+          "MIT"
+        ],
+        "maintainers": [
+          {
+            "name": "leonnelc@aur",
+            "url": "https://aur.archlinux.org/packages?SeB=m&K=leonnelc"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-10-27T02:04:55Z",
+        "install": "paru -S bun-bin",
+        "separate": false
+      },
+      {
+        "source": "github",
+        "channel": "GitHub Releases",
+        "repo": "github",
+        "repoName": "GitHub Releases",
+        "repoUrl": "https://github.com/oven-sh/bun/releases",
+        "section": "zip",
+        "name": "bun",
+        "version": "1.5.0",
+        "origVersion": "bun-v1.5.0",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "oven-sh",
+            "url": "https://github.com/oven-sh"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-18T22:02:22Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "homebrew",
+        "channel": "Homebrew Tap",
+        "repo": "homebrew_tap",
+        "repoName": "Homebrew Tap",
+        "repoUrl": "https://github.com/oven-sh/homebrew-bun",
+        "section": "formula",
+        "name": "bun",
+        "version": "1.5.0",
+        "origVersion": "1.5.0",
+        "url": "https://github.com/oven-sh/homebrew-bun/blob/HEAD/Formula/bun.rb",
+        "summary": "Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.",
+        "category": null,
+        "licenses": [
+          "MIT"
+        ],
+        "maintainers": [
+          {
+            "name": "oven-sh",
+            "url": "https://github.com/oven-sh"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": null,
+        "install": "brew install oven-sh/bun/bun",
+        "separate": false
+      }
+    ],
+    "fish": [
+      {
+        "source": "aur",
+        "channel": "AUR",
+        "repo": "aur",
+        "repoName": "AUR",
+        "repoUrl": "https://aur.archlinux.org",
+        "section": null,
+        "name": "fish-git",
+        "version": "4.7.0.r1.gfb29c85a6",
+        "origVersion": "2:4.7.0.r1.gfb29c85a6-1",
+        "url": "https://aur.archlinux.org/packages/fish-git",
+        "summary": "User friendly shell intended mostly for interactive use.",
+        "category": null,
+        "licenses": [
+          "GPL-2.0-only AND BSD-3-Clause AND ISC AND MIT AND PSF-2.0"
+        ],
+        "maintainers": [
+          {
+            "name": "akiirui@aur",
+            "url": "https://aur.archlinux.org/packages?SeB=m&K=akiirui"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-05-06T07:28:48Z",
+        "install": "paru -S fish-git",
+        "separate": false
+      },
+      {
+        "source": "github",
+        "channel": "GitHub Releases",
+        "repo": "github",
+        "repoName": "GitHub Releases",
+        "repoUrl": "https://github.com/fish-shell/fish-shell/releases",
+        "section": "pkg, tar, zip",
+        "name": "fish-shell",
+        "version": "4.10.0",
+        "origVersion": "4.10.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.10.0",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "fish-shell",
+            "url": "https://github.com/fish-shell"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-21T16:58:55Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "ppa",
+        "channel": "Ubuntu PPA",
+        "repo": "ppa_ubuntu_20.04",
+        "repoName": "Ubuntu 20.04 PPA",
+        "repoUrl": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4",
+        "section": "focal/main",
+        "name": "fish",
+        "version": "4.1.1",
+        "origVersion": "4.1.1-1~focal",
+        "url": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4/+packages",
+        "summary": null,
+        "category": "shells",
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "fish-shell@launchpad",
+            "url": "https://launchpad.net/~fish-shell"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2025-10-03T09:20:22Z",
+        "install": "sudo add-apt-repository ppa:fish-shell/release-4 && sudo apt install fish",
+        "separate": false
+      },
+      {
+        "source": "ppa",
+        "channel": "Ubuntu PPA",
+        "repo": "ppa_ubuntu_22.04",
+        "repoName": "Ubuntu 22.04 PPA",
+        "repoUrl": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4",
+        "section": "jammy/main",
+        "name": "fish",
+        "version": "4.10.0",
+        "origVersion": "4.10.0-1~jammy",
+        "url": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4/+packages",
+        "summary": null,
+        "category": "shells",
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "fish-shell@launchpad",
+            "url": "https://launchpad.net/~fish-shell"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-23T15:19:22Z",
+        "install": "sudo add-apt-repository ppa:fish-shell/release-4 && sudo apt install fish",
+        "separate": false
+      },
+      {
+        "source": "ppa",
+        "channel": "Ubuntu PPA",
+        "repo": "ppa_ubuntu_24.04",
+        "repoName": "Ubuntu 24.04 PPA",
+        "repoUrl": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4",
+        "section": "noble/main",
+        "name": "fish",
+        "version": "4.10.0",
+        "origVersion": "4.10.0-1~noble",
+        "url": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4/+packages",
+        "summary": null,
+        "category": "shells",
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "fish-shell@launchpad",
+            "url": "https://launchpad.net/~fish-shell"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-23T15:19:22Z",
+        "install": "sudo add-apt-repository ppa:fish-shell/release-4 && sudo apt install fish",
+        "separate": false
+      },
+      {
+        "source": "ppa",
+        "channel": "Ubuntu PPA",
+        "repo": "ppa_ubuntu_26.04",
+        "repoName": "Ubuntu 26.04 PPA",
+        "repoUrl": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4",
+        "section": "resolute/main",
+        "name": "fish",
+        "version": "4.10.0",
+        "origVersion": "4.10.0-1~resolute",
+        "url": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4/+packages",
+        "summary": null,
+        "category": "shells",
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "fish-shell@launchpad",
+            "url": "https://launchpad.net/~fish-shell"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-23T15:19:22Z",
+        "install": "sudo add-apt-repository ppa:fish-shell/release-4 && sudo apt install fish",
+        "separate": false
+      },
+      {
+        "source": "ppa",
+        "channel": "Ubuntu PPA",
+        "repo": "ppa_ubuntu_26.10",
+        "repoName": "Ubuntu 26.10 PPA",
+        "repoUrl": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4",
+        "section": "stonking/main",
+        "name": "fish",
+        "version": "4.10.0",
+        "origVersion": "4.10.0-1~stonking",
+        "url": "https://launchpad.net/~fish-shell/+archive/ubuntu/release-4/+packages",
+        "summary": null,
+        "category": "shells",
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "fish-shell@launchpad",
+            "url": "https://launchpad.net/~fish-shell"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-23T15:19:22Z",
+        "install": "sudo add-apt-repository ppa:fish-shell/release-4 && sudo apt install fish",
+        "separate": false
+      }
+    ],
+    "lazygit": [
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_amazonlinux_2023",
+        "repoName": "Amazon Linux 2023 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "aur",
+        "channel": "AUR",
+        "repo": "aur",
+        "repoName": "AUR",
+        "repoUrl": "https://aur.archlinux.org",
+        "section": null,
+        "name": "lazygit-git",
+        "version": "0.38.2.r89.ec5075104",
+        "origVersion": "0.38.2.r89.ec5075104-1",
+        "url": "https://aur.archlinux.org/packages/lazygit-git",
+        "summary": "A simple terminal UI for git commands",
+        "category": null,
+        "licenses": [
+          "MIT"
+        ],
+        "maintainers": [
+          {
+            "name": "fuero@aur",
+            "url": "https://aur.archlinux.org/packages?SeB=m&K=fuero"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2023-05-22T08:45:33Z",
+        "install": "paru -S lazygit-git",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_centos-stream_9",
+        "repoName": "CentOS Stream 9 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_centos-stream_10",
+        "repoName": "CentOS Stream 10 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_epel_10",
+        "repoName": "EPEL 10 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_fedora_43",
+        "repoName": "Fedora 43 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "riscv64",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_fedora_44",
+        "repoName": "Fedora 44 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "riscv64",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_fedora_45",
+        "repoName": "Fedora 45 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "riscv64",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_fedora_rawhide",
+        "repoName": "Fedora Rawhide COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "aarch64",
+          "ppc64le",
+          "riscv64",
+          "s390x",
+          "x86_64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "github",
+        "channel": "GitHub Releases",
+        "repo": "github",
+        "repoName": "GitHub Releases",
+        "repoUrl": "https://github.com/jesseduffield/lazygit/releases",
+        "section": "tar, zip",
+        "name": "lazygit",
+        "version": "0.69.0",
+        "origVersion": "v0.69.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "jesseduffield",
+            "url": "https://github.com/jesseduffield"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-25T13:45:39Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "copr",
+        "channel": "Fedora COPR",
+        "repo": "copr_rocky_10",
+        "repoName": "Rocky Linux 10 COPR",
+        "repoUrl": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/",
+        "section": "dejan/lazygit",
+        "name": "lazygit",
+        "version": "0.66.2",
+        "origVersion": "0.66.2-1",
+        "url": "https://copr.fedorainfracloud.org/coprs/dejan/lazygit/package/lazygit/",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "dejan@copr",
+            "url": "https://copr.fedorainfracloud.org/coprs/dejan/"
+          }
+        ],
+        "arches": [
+          "riscv64"
+        ],
+        "failedArches": [],
+        "updatedAt": "2026-10-17T11:31:01Z",
+        "install": "sudo dnf copr enable dejan/lazygit && sudo dnf install lazygit",
+        "separate": false
+      },
+      {
+        "source": "vaur",
+        "channel": "VAUR",
+        "repo": "vaur",
+        "repoName": "VAUR",
+        "repoUrl": "https://vaur.butterfly.so",
+        "section": null,
+        "name": "lazygit-git",
+        "version": "0.38.2.r89.ec5075104",
+        "origVersion": "0.38.2.r89.ec5075104-1",
+        "url": "https://vaur.butterfly.so/packages/lazygit-git",
+        "summary": "A simple terminal UI for git commands",
+        "category": null,
+        "licenses": [
+          "MIT"
+        ],
+        "maintainers": [],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": null,
+        "install": null,
+        "separate": false
+      }
+    ],
+    "signal-desktop": [
+      {
+        "source": "github",
+        "channel": "GitHub Releases",
+        "repo": "github",
+        "repoName": "GitHub Releases",
+        "repoUrl": "https://github.com/signalapp/Signal-Desktop/releases",
+        "section": null,
+        "name": "Signal-Desktop",
+        "version": "8.39.3",
+        "origVersion": "v8.39.3",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.3",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "signalapp",
+            "url": "https://github.com/signalapp"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-18T22:57:11Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "feed",
+        "channel": "updates.signal.org",
+        "repo": "feed_updates.signal.org_linux",
+        "repoName": "updates.signal.org Linux",
+        "repoUrl": "https://updates.signal.org",
+        "section": null,
+        "name": "signal-desktop",
+        "version": "8.39.3",
+        "origVersion": "8.39.3",
+        "url": "https://updates.signal.org/desktop/signal-desktop_8.39.3_x86_64.AppImage",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-18T23:02:28Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "feed",
+        "channel": "updates.signal.org",
+        "repo": "feed_updates.signal.org_macos",
+        "repoName": "updates.signal.org macOS",
+        "repoUrl": "https://updates.signal.org",
+        "section": null,
+        "name": "signal-desktop-mac-x64",
+        "version": "8.39.3",
+        "origVersion": "8.39.3",
+        "url": "https://updates.signal.org/desktop/signal-desktop-mac-x64-8.39.3.zip",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-18T23:10:13Z",
+        "install": null,
+        "separate": false
+      },
+      {
+        "source": "feed",
+        "channel": "updates.signal.org",
+        "repo": "feed_updates.signal.org_windows",
+        "repoName": "updates.signal.org Windows",
+        "repoUrl": "https://updates.signal.org",
+        "section": null,
+        "name": "signal-desktop-win-x64",
+        "version": "8.39.3",
+        "origVersion": "8.39.3",
+        "url": "https://updates.signal.org/desktop/signal-desktop-win-x64-8.39.3.exe",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": "2026-12-18T23:07:58Z",
+        "install": null,
+        "separate": false
+      }
+    ],
+    "starlight": [
+      {
+        "source": "source",
+        "channel": "GitHub Source",
+        "repo": "github_source",
+        "repoName": "GitHub Source",
+        "repoUrl": "https://github.com/withastro/starlight",
+        "section": null,
+        "name": "starlight",
+        "version": "0.43.4",
+        "origVersion": "0.43.4",
+        "url": "https://github.com/withastro/starlight",
+        "summary": null,
+        "category": null,
+        "licenses": [],
+        "maintainers": [
+          {
+            "name": "withastro",
+            "url": "https://github.com/withastro"
+          }
+        ],
+        "arches": [],
+        "failedArches": [],
+        "updatedAt": null,
+        "install": null,
+        "separate": false
+      }
+    ]
+  },
+  "releases": {
+    "antennapod": [
+      {
+        "version": "3.13.0",
+        "title": "3.13.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.13.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-22T14:12:43Z"
+      },
+      {
+        "version": "3.12.3",
+        "title": "3.12.3",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.12.3",
+        "prerelease": false,
+        "publishedAt": "2026-10-13T06:21:52Z"
+      },
+      {
+        "version": "3.12.2",
+        "title": "3.12.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.12.2",
+        "prerelease": false,
+        "publishedAt": "2026-09-18T14:59:27Z"
+      },
+      {
+        "version": "3.12.1",
+        "title": "3.12.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.12.1",
+        "prerelease": false,
+        "publishedAt": "2026-09-05T09:35:52Z"
+      },
+      {
+        "version": "3.12.0",
+        "title": "3.12.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.12.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-14T22:19:31Z"
+      },
+      {
+        "version": "3.11.4",
+        "title": "3.11.4",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.11.4",
+        "prerelease": false,
+        "publishedAt": "2026-05-14T13:01:21Z"
+      },
+      {
+        "version": "3.11.2",
+        "title": "3.11.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.11.2",
+        "prerelease": false,
+        "publishedAt": "2026-04-11T09:46:32Z"
+      },
+      {
+        "version": "3.11.0",
+        "title": "3.11.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.11.0",
+        "prerelease": false,
+        "publishedAt": "2026-01-13T18:17:36Z"
+      },
+      {
+        "version": "3.10.3",
+        "title": "3.10.3",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.10.3",
+        "prerelease": false,
+        "publishedAt": "2025-12-21T20:58:04Z"
+      },
+      {
+        "version": "3.10.2",
+        "title": "3.10.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.10.2",
+        "prerelease": false,
+        "publishedAt": "2025-11-29T08:51:57Z"
+      },
+      {
+        "version": "3.9.0",
+        "title": "3.9.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.9.0",
+        "prerelease": false,
+        "publishedAt": "2025-08-01T14:13:52Z"
+      },
+      {
+        "version": "3.8.0",
+        "title": "3.8.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.8.0",
+        "prerelease": false,
+        "publishedAt": "2025-04-13T15:57:39Z"
+      },
+      {
+        "version": "3.7.0",
+        "title": "3.7.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.7.0",
+        "prerelease": false,
+        "publishedAt": "2025-03-16T14:12:58Z"
+      },
+      {
+        "version": "3.6.1",
+        "title": "3.6.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.6.1",
+        "prerelease": false,
+        "publishedAt": "2025-01-05T15:18:12Z"
+      },
+      {
+        "version": "3.6.0",
+        "title": "3.6.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.6.0",
+        "prerelease": false,
+        "publishedAt": "2024-12-20T16:42:47Z"
+      },
+      {
+        "version": "3.5.0",
+        "title": "3.5.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.5.0",
+        "prerelease": false,
+        "publishedAt": "2024-09-25T16:52:31Z"
+      },
+      {
+        "version": "3.4.1",
+        "title": "3.4.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.4.1",
+        "prerelease": false,
+        "publishedAt": "2024-07-13T10:40:38Z"
+      },
+      {
+        "version": "3.4.0",
+        "title": "3.4.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.4.0",
+        "prerelease": false,
+        "publishedAt": "2024-05-26T19:20:08Z"
+      },
+      {
+        "version": "3.3.2",
+        "title": "3.3.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.3.2",
+        "prerelease": false,
+        "publishedAt": "2024-03-29T18:20:37Z"
+      },
+      {
+        "version": "3.2.0",
+        "title": "3.2.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.2.0",
+        "prerelease": false,
+        "publishedAt": "2023-12-03T13:36:05Z"
+      },
+      {
+        "version": "3.1.2",
+        "title": "3.1.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.1.2",
+        "prerelease": false,
+        "publishedAt": "2023-11-01T13:48:56Z"
+      },
+      {
+        "version": "3.1.1",
+        "title": "3.1.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.1.1",
+        "prerelease": false,
+        "publishedAt": "2023-09-19T19:22:36Z"
+      },
+      {
+        "version": "3.1.0",
+        "title": "3.1.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.1.0",
+        "prerelease": false,
+        "publishedAt": "2023-08-28T15:31:22Z"
+      },
+      {
+        "version": "3.0.2",
+        "title": "3.0.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/3.0.2",
+        "prerelease": false,
+        "publishedAt": "2023-05-05T17:18:25Z"
+      },
+      {
+        "version": "2.7.1",
+        "title": "2.7.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.7.1",
+        "prerelease": false,
+        "publishedAt": "2022-10-11T06:10:55Z"
+      },
+      {
+        "version": "2.6.2",
+        "title": "2.6.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.6.2",
+        "prerelease": false,
+        "publishedAt": "2022-08-04T17:54:17Z"
+      },
+      {
+        "version": "2.6.1",
+        "title": "2.6.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.6.1",
+        "prerelease": false,
+        "publishedAt": "2022-07-08T21:01:43Z"
+      },
+      {
+        "version": "2.5.2",
+        "title": "2.5.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.5.2",
+        "prerelease": false,
+        "publishedAt": "2022-05-03T20:01:02Z"
+      },
+      {
+        "version": "2.5.1",
+        "title": "2.5.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.5.1",
+        "prerelease": false,
+        "publishedAt": "2022-04-06T20:17:11Z"
+      },
+      {
+        "version": "2.5.0",
+        "title": "2.5.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.5.0",
+        "prerelease": false,
+        "publishedAt": "2022-03-12T09:45:26Z"
+      },
+      {
+        "version": "2.4.2",
+        "title": "2.4.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.4.2",
+        "prerelease": false,
+        "publishedAt": "2022-01-16T21:40:54Z"
+      },
+      {
+        "version": "2.4.1",
+        "title": "2.4.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.4.1",
+        "prerelease": false,
+        "publishedAt": "2021-12-14T20:07:42Z"
+      },
+      {
+        "version": "2.4.0",
+        "title": "2.4.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.4.0",
+        "prerelease": false,
+        "publishedAt": "2021-11-14T12:29:28Z"
+      },
+      {
+        "version": "2.3.2",
+        "title": "2.3.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.3.2",
+        "prerelease": false,
+        "publishedAt": "2021-08-31T06:51:31Z"
+      },
+      {
+        "version": "2.3.1",
+        "title": "2.3.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.3.1",
+        "prerelease": false,
+        "publishedAt": "2021-07-26T18:41:41Z"
+      },
+      {
+        "version": "2.3.0",
+        "title": "2.3.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.3.0",
+        "prerelease": false,
+        "publishedAt": "2021-07-22T20:42:31Z"
+      },
+      {
+        "version": "2.2.1",
+        "title": "2.2.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.2.1",
+        "prerelease": false,
+        "publishedAt": "2021-05-21T20:41:50Z"
+      },
+      {
+        "version": "2.2.0",
+        "title": "2.2.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.2.0",
+        "prerelease": false,
+        "publishedAt": "2021-05-08T09:55:44Z"
+      },
+      {
+        "version": "2.1.4",
+        "title": "2.1.4",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.1.4",
+        "prerelease": false,
+        "publishedAt": "2021-02-24T14:49:51Z"
+      },
+      {
+        "version": "2.1.3",
+        "title": "2.1.3",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.1.3",
+        "prerelease": false,
+        "publishedAt": "2021-02-14T21:44:54Z"
+      },
+      {
+        "version": "2.1.2",
+        "title": "2.1.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.1.2",
+        "prerelease": false,
+        "publishedAt": "2021-01-11T17:03:02Z"
+      },
+      {
+        "version": "2.1.1",
+        "title": "2.1.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.1.1",
+        "prerelease": false,
+        "publishedAt": "2020-12-13T13:49:42Z"
+      },
+      {
+        "version": "2.0.3",
+        "title": "2.0.3",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.0.3",
+        "prerelease": false,
+        "publishedAt": "2020-11-01T20:02:25Z"
+      },
+      {
+        "version": "2.0.2",
+        "title": "2.0.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.0.2",
+        "prerelease": false,
+        "publishedAt": "2020-10-18T07:32:04Z"
+      },
+      {
+        "version": "2.0.1",
+        "title": "2.0.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/2.0.1",
+        "prerelease": false,
+        "publishedAt": "2020-10-13T07:08:55Z"
+      },
+      {
+        "version": "1.8.3",
+        "title": "1.8.3",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/1.8.3",
+        "prerelease": false,
+        "publishedAt": "2020-07-28T22:16:17Z"
+      },
+      {
+        "version": "1.8.2",
+        "title": "1.8.2",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/1.8.2",
+        "prerelease": false,
+        "publishedAt": "2020-07-25T08:18:29Z"
+      },
+      {
+        "version": "1.8.1",
+        "title": "1.8.1",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/1.8.1",
+        "prerelease": false,
+        "publishedAt": "2020-02-12T09:42:23Z"
+      },
+      {
+        "version": "1.8.0",
+        "title": "1.8.0",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/1.8.0",
+        "prerelease": false,
+        "publishedAt": "2020-01-26T11:22:35Z"
+      },
+      {
+        "version": "1.7.3",
+        "title": "1.7.3",
+        "url": "https://github.com/AntennaPod/AntennaPod/releases/tag/1.7.3b",
+        "prerelease": false,
+        "publishedAt": "2019-09-28T10:34:45Z"
+      }
+    ],
+    "bun": [
+      {
+        "version": "1.5.0",
+        "title": "Bun v1.5",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-18T22:02:22Z"
+      },
+      {
+        "version": "1.4.5",
+        "title": "Bun v1.4.5",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5",
+        "prerelease": false,
+        "publishedAt": "2026-11-19T08:47:28Z"
+      },
+      {
+        "version": "1.4.4",
+        "title": "Bun v1.4.4",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.4",
+        "prerelease": false,
+        "publishedAt": "2026-10-22T10:11:32Z"
+      },
+      {
+        "version": "1.4.3",
+        "title": "Bun v1.4.3",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.3",
+        "prerelease": false,
+        "publishedAt": "2026-10-10T05:24:54Z"
+      },
+      {
+        "version": "1.4.2",
+        "title": "Bun v1.4.2",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.2",
+        "prerelease": false,
+        "publishedAt": "2026-09-05T05:55:48Z"
+      },
+      {
+        "version": "1.4.1",
+        "title": "Bun v1.4.1",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.1",
+        "prerelease": false,
+        "publishedAt": "2026-09-04T08:33:19Z"
+      },
+      {
+        "version": "1.4.0",
+        "title": "Bun v1.4",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-20T14:07:21Z"
+      },
+      {
+        "version": "1.3.14",
+        "title": "Bun v1.3.14",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.14",
+        "prerelease": false,
+        "publishedAt": "2026-05-13T03:48:28Z"
+      },
+      {
+        "version": "1.3.13",
+        "title": "Bun v1.3.13",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.13",
+        "prerelease": false,
+        "publishedAt": "2026-04-20T08:07:57Z"
+      },
+      {
+        "version": "1.3.12",
+        "title": "Bun v1.3.12",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.12",
+        "prerelease": false,
+        "publishedAt": "2026-04-10T03:04:46Z"
+      },
+      {
+        "version": "1.3.11",
+        "title": "Bun v1.3.11",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.11",
+        "prerelease": false,
+        "publishedAt": "2026-03-18T04:31:40Z"
+      },
+      {
+        "version": "1.3.10",
+        "title": "Bun v1.3.10",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.10",
+        "prerelease": false,
+        "publishedAt": "2026-02-26T07:08:20Z"
+      },
+      {
+        "version": "1.3.9",
+        "title": "Bun v1.3.9",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.9",
+        "prerelease": false,
+        "publishedAt": "2026-02-08T09:31:23Z"
+      },
+      {
+        "version": "1.3.8",
+        "title": "Bun v1.3.8",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.8",
+        "prerelease": false,
+        "publishedAt": "2026-01-29T10:38:16Z"
+      },
+      {
+        "version": "1.3.7",
+        "title": "Bun v1.3.7",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.7",
+        "prerelease": false,
+        "publishedAt": "2026-01-27T07:04:03Z"
+      },
+      {
+        "version": "1.3.6",
+        "title": "Bun v1.3.6",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.6",
+        "prerelease": false,
+        "publishedAt": "2026-01-13T02:27:21Z"
+      },
+      {
+        "version": "1.3.5",
+        "title": "Bun v1.3.5",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.5",
+        "prerelease": false,
+        "publishedAt": "2025-12-17T16:55:41Z"
+      },
+      {
+        "version": "1.3.4",
+        "title": "Bun v1.3.4",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.4",
+        "prerelease": false,
+        "publishedAt": "2025-12-07T04:53:19Z"
+      },
+      {
+        "version": "1.3.3",
+        "title": "Bun v1.3.3",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.3",
+        "prerelease": false,
+        "publishedAt": "2025-11-21T19:32:02Z"
+      },
+      {
+        "version": "1.3.2",
+        "title": "Bun v1.3.2",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.2",
+        "prerelease": false,
+        "publishedAt": "2025-11-08T07:57:10Z"
+      },
+      {
+        "version": "1.3.1",
+        "title": "Bun v1.3.1",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.1",
+        "prerelease": false,
+        "publishedAt": "2025-10-22T07:53:48Z"
+      },
+      {
+        "version": "1.3.0",
+        "title": "Bun v1.3",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.3.0",
+        "prerelease": false,
+        "publishedAt": "2025-10-10T20:32:14Z"
+      },
+      {
+        "version": "1.2.23",
+        "title": "Bun v1.2.23",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.23",
+        "prerelease": false,
+        "publishedAt": "2025-09-28T14:23:34Z"
+      },
+      {
+        "version": "1.2.22",
+        "title": "Bun v1.2.22",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.22",
+        "prerelease": false,
+        "publishedAt": "2025-09-14T13:01:31Z"
+      },
+      {
+        "version": "1.2.21",
+        "title": "Bun v1.2.21",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.21",
+        "prerelease": false,
+        "publishedAt": "2025-08-25T11:51:34Z"
+      },
+      {
+        "version": "1.2.20",
+        "title": "Bun v1.2.20",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.20",
+        "prerelease": false,
+        "publishedAt": "2025-08-10T12:07:43Z"
+      },
+      {
+        "version": "1.2.19",
+        "title": "Bun v1.2.19",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.19",
+        "prerelease": false,
+        "publishedAt": "2025-07-19T12:33:01Z"
+      },
+      {
+        "version": "1.2.18",
+        "title": "Bun v1.2.18",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.18",
+        "prerelease": false,
+        "publishedAt": "2025-07-03T12:49:14Z"
+      },
+      {
+        "version": "1.2.17",
+        "title": "Bun v1.2.17",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.17",
+        "prerelease": false,
+        "publishedAt": "2025-06-21T08:09:02Z"
+      },
+      {
+        "version": "1.2.16",
+        "title": "Bun v1.2.16",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.16",
+        "prerelease": false,
+        "publishedAt": "2025-06-12T04:57:40Z"
+      },
+      {
+        "version": "1.2.15",
+        "title": "Bun v1.2.15",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.15",
+        "prerelease": false,
+        "publishedAt": "2025-05-28T18:50:08Z"
+      },
+      {
+        "version": "1.2.14",
+        "title": "Bun v1.2.14",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.14",
+        "prerelease": false,
+        "publishedAt": "2025-05-21T23:54:06Z"
+      },
+      {
+        "version": "1.2.13",
+        "title": "Bun v1.2.13",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.13",
+        "prerelease": false,
+        "publishedAt": "2025-05-10T14:03:23Z"
+      },
+      {
+        "version": "1.2.12",
+        "title": "Bun v1.2.12",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.12",
+        "prerelease": false,
+        "publishedAt": "2025-05-04T08:01:27Z"
+      },
+      {
+        "version": "1.2.11",
+        "title": "Bun v1.2.11",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.11",
+        "prerelease": false,
+        "publishedAt": "2025-04-29T05:50:13Z"
+      },
+      {
+        "version": "1.2.10",
+        "title": "Bun v1.2.10",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.10",
+        "prerelease": false,
+        "publishedAt": "2025-04-17T06:30:13Z"
+      },
+      {
+        "version": "1.2.9",
+        "title": "Bun v1.2.9",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.9",
+        "prerelease": false,
+        "publishedAt": "2025-04-09T06:47:14Z"
+      },
+      {
+        "version": "1.2.8",
+        "title": "Bun v1.2.8",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.8",
+        "prerelease": false,
+        "publishedAt": "2025-03-31T16:29:44Z"
+      },
+      {
+        "version": "1.2.7",
+        "title": "Bun v1.2.7",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.7",
+        "prerelease": false,
+        "publishedAt": "2025-03-27T10:33:51Z"
+      },
+      {
+        "version": "1.2.6",
+        "title": "Bun v1.2.6",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.6",
+        "prerelease": false,
+        "publishedAt": "2025-03-25T08:03:35Z"
+      },
+      {
+        "version": "1.2.5",
+        "title": "Bun v1.2.5",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.5",
+        "prerelease": false,
+        "publishedAt": "2025-03-11T02:50:11Z"
+      },
+      {
+        "version": "1.2.4",
+        "title": "Bun v1.2.4",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.4",
+        "prerelease": false,
+        "publishedAt": "2025-02-26T10:17:09Z"
+      },
+      {
+        "version": "1.2.3",
+        "title": "Bun v1.2.3",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.3",
+        "prerelease": false,
+        "publishedAt": "2025-02-22T07:11:06Z"
+      },
+      {
+        "version": "1.2.2",
+        "title": "Bun v1.2.2",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.2",
+        "prerelease": false,
+        "publishedAt": "2025-02-01T05:38:16Z"
+      },
+      {
+        "version": "1.2.1",
+        "title": "Bun v1.2.1",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.1",
+        "prerelease": false,
+        "publishedAt": "2025-01-27T23:04:17Z"
+      },
+      {
+        "version": "1.2.0",
+        "title": "Bun 1.2",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.2.0",
+        "prerelease": false,
+        "publishedAt": "2025-01-22T16:31:39Z"
+      },
+      {
+        "version": "1.1.45",
+        "title": "Bun v1.1.45",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.1.45",
+        "prerelease": false,
+        "publishedAt": "2025-01-17T15:43:59Z"
+      },
+      {
+        "version": "1.1.44",
+        "title": "Bun v1.1.44",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.1.44",
+        "prerelease": false,
+        "publishedAt": "2025-01-17T04:15:48Z"
+      },
+      {
+        "version": "1.1.43",
+        "title": "Bun v1.1.43",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.1.43",
+        "prerelease": false,
+        "publishedAt": "2025-01-08T16:50:32Z"
+      },
+      {
+        "version": "1.1.42",
+        "title": "Bun v1.1.42",
+        "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.1.42",
+        "prerelease": false,
+        "publishedAt": "2024-12-21T04:51:39Z"
+      }
+    ],
+    "fish": [
+      {
+        "version": "4.10.0",
+        "title": "fish 4.10.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.10.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-21T16:58:55Z"
+      },
+      {
+        "version": "4.9.3",
+        "title": "fish 4.9.3",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.3",
+        "prerelease": false,
+        "publishedAt": "2026-09-08T19:27:08Z"
+      },
+      {
+        "version": "4.9.2",
+        "title": "fish 4.9.2",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.2",
+        "prerelease": false,
+        "publishedAt": "2026-09-05T11:15:05Z"
+      },
+      {
+        "version": "4.9.1",
+        "title": "fish 4.9.1",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.1",
+        "prerelease": false,
+        "publishedAt": "2026-09-04T11:42:57Z"
+      },
+      {
+        "version": "4.9.0",
+        "title": "fish 4.9.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.0",
+        "prerelease": false,
+        "publishedAt": "2026-09-03T16:51:16Z"
+      },
+      {
+        "version": "4.8.1",
+        "title": "fish 4.8.1",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.8.1",
+        "prerelease": false,
+        "publishedAt": "2026-07-13T23:48:39Z"
+      },
+      {
+        "version": "4.8.0",
+        "title": "fish 4.8.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.8.0",
+        "prerelease": false,
+        "publishedAt": "2026-06-24T10:07:20Z"
+      },
+      {
+        "version": "4.7.1",
+        "title": "fish 4.7.1",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.7.1",
+        "prerelease": false,
+        "publishedAt": "2026-05-07T16:58:34Z"
+      },
+      {
+        "version": "4.7.0",
+        "title": "fish 4.7.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.7.0",
+        "prerelease": false,
+        "publishedAt": "2026-05-06T06:51:16Z"
+      },
+      {
+        "version": "4.6.0",
+        "title": "fish 4.6.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.6.0",
+        "prerelease": false,
+        "publishedAt": "2026-03-28T05:16:06Z"
+      },
+      {
+        "version": "4.5.0",
+        "title": "fish 4.5.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.5.0",
+        "prerelease": false,
+        "publishedAt": "2026-02-17T00:53:51Z"
+      },
+      {
+        "version": "4.4.0",
+        "title": "fish 4.4.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.4.0",
+        "prerelease": false,
+        "publishedAt": "2026-02-03T01:39:22Z"
+      },
+      {
+        "version": "4.3.3",
+        "title": "fish 4.3.3",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.3",
+        "prerelease": false,
+        "publishedAt": "2026-01-07T07:52:29Z"
+      },
+      {
+        "version": "4.3.2",
+        "title": "fish 4.3.2",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.2",
+        "prerelease": false,
+        "publishedAt": "2025-12-30T16:42:52Z"
+      },
+      {
+        "version": "4.3.1",
+        "title": "fish 4.3.1",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.1",
+        "prerelease": false,
+        "publishedAt": "2025-12-28T16:16:30Z"
+      },
+      {
+        "version": "4.3.0",
+        "title": "fish 4.3.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.0",
+        "prerelease": false,
+        "publishedAt": "2025-12-28T09:45:22Z"
+      },
+      {
+        "version": "4.2.1",
+        "title": "fish 4.2.1",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.2.1",
+        "prerelease": false,
+        "publishedAt": "2025-11-13T12:32:19Z"
+      },
+      {
+        "version": "4.2.0",
+        "title": "fish 4.2.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.2.0",
+        "prerelease": false,
+        "publishedAt": "2025-11-10T09:18:53Z"
+      },
+      {
+        "version": "4.1.2",
+        "title": "fish 4.1.2",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.1.2",
+        "prerelease": false,
+        "publishedAt": "2025-10-07T21:20:54Z"
+      },
+      {
+        "version": "4.1.1",
+        "title": "fish 4.1.1",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.1.1",
+        "prerelease": false,
+        "publishedAt": "2025-09-30T17:50:20Z"
+      },
+      {
+        "version": "4.1.0",
+        "title": "fish 4.1.0",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.1.0",
+        "prerelease": false,
+        "publishedAt": "2025-09-27T20:41:57Z"
+      },
+      {
+        "version": "4.0.9",
+        "title": "fish 4.0.9",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.9",
+        "prerelease": false,
+        "publishedAt": "2025-09-27T20:17:41Z"
+      },
+      {
+        "version": "4.0.8",
+        "title": "fish 4.0.8",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.8",
+        "prerelease": false,
+        "publishedAt": "2025-09-18T08:19:35Z"
+      },
+      {
+        "version": "4.0.6",
+        "title": "fish 4.0.6",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.6",
+        "prerelease": false,
+        "publishedAt": "2025-09-12T10:30:38Z"
+      },
+      {
+        "version": "4.0.2",
+        "title": "fish 4.0.2 (released April 20, 2025)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.2",
+        "prerelease": false,
+        "publishedAt": "2025-04-20T13:35:08Z"
+      },
+      {
+        "version": "4.0.1",
+        "title": "fish 4.0.1 (released March 12, 2025)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.1",
+        "prerelease": false,
+        "publishedAt": "2025-03-13T03:25:12Z"
+      },
+      {
+        "version": "4.0.0",
+        "title": "fish 4.0.0 (released February 27, 2025)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.0",
+        "prerelease": false,
+        "publishedAt": "2025-02-27T13:03:02Z"
+      },
+      {
+        "version": "4.0",
+        "title": "fish 4.0b1 (released December 17, 2024)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0b1",
+        "prerelease": true,
+        "publishedAt": "2024-12-17T15:22:08Z"
+      },
+      {
+        "version": "3.7.1",
+        "title": "fish 3.7.1 (released March 19, 2024)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.7.1",
+        "prerelease": false,
+        "publishedAt": "2024-03-19T05:29:28Z"
+      },
+      {
+        "version": "3.7.0",
+        "title": "fish 3.7.0 (released January 1, 2024)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.7.0",
+        "prerelease": false,
+        "publishedAt": "2024-01-01T15:28:57Z"
+      },
+      {
+        "version": "3.6.4",
+        "title": "fish 3.6.4 (released December 5, 2023)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.6.4",
+        "prerelease": false,
+        "publishedAt": "2023-12-05T14:41:19Z"
+      },
+      {
+        "version": "3.6.3",
+        "title": "fish 3.6.3 (released December 4, 2023)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.6.3",
+        "prerelease": false,
+        "publishedAt": "2023-12-04T16:10:26Z"
+      },
+      {
+        "version": "3.6.2",
+        "title": "fish 3.6.2 (released December 4, 2023)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.6.2",
+        "prerelease": false,
+        "publishedAt": "2023-12-04T15:21:32Z"
+      },
+      {
+        "version": "3.6.1",
+        "title": "fish 3.6.1 (released March 25, 2023)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.6.1",
+        "prerelease": false,
+        "publishedAt": "2023-03-25T09:09:19Z"
+      },
+      {
+        "version": "3.6.0",
+        "title": "fish 3.6.0 (released January 7, 2023)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.6.0",
+        "prerelease": false,
+        "publishedAt": "2023-01-07T14:43:27Z"
+      },
+      {
+        "version": "3.5.1",
+        "title": "fish 3.5.1 (released July 20, 2022)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.5.1",
+        "prerelease": false,
+        "publishedAt": "2022-07-20T13:55:57Z"
+      },
+      {
+        "version": "3.5.0",
+        "title": "fish 3.5.0 (released June 16, 2022)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.5.0",
+        "prerelease": false,
+        "publishedAt": "2022-06-16T11:30:49Z"
+      },
+      {
+        "version": "3.4.1",
+        "title": "fish 3.4.1 (released March 25, 2022)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.4.1",
+        "prerelease": false,
+        "publishedAt": "2022-03-25T16:43:30Z"
+      },
+      {
+        "version": "3.4.0",
+        "title": "fish 3.4.0 (released March 12, 2022)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.4.0",
+        "prerelease": false,
+        "publishedAt": "2022-03-12T15:21:51Z"
+      },
+      {
+        "version": "3.3.1",
+        "title": "fish 3.3.1 (released July 6, 2021)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.3.1",
+        "prerelease": false,
+        "publishedAt": "2021-07-06T15:27:54Z"
+      },
+      {
+        "version": "3.3.0",
+        "title": "fish 3.3.0 (released June 28, 2021)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.3.0",
+        "prerelease": false,
+        "publishedAt": "2021-06-28T15:01:31Z"
+      },
+      {
+        "version": "3.2.2",
+        "title": "fish 3.2.2 (released April 7, 2021)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.2.2",
+        "prerelease": false,
+        "publishedAt": "2021-04-07T13:06:40Z"
+      },
+      {
+        "version": "3.2.1",
+        "title": "fish 3.2.1 (released March 18, 2021)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.2.1",
+        "prerelease": false,
+        "publishedAt": "2021-03-18T04:05:35Z"
+      },
+      {
+        "version": "3.2.0",
+        "title": "fish 3.2.0 (released March 1, 2021)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.2.0",
+        "prerelease": false,
+        "publishedAt": "2021-03-01T13:45:00Z"
+      },
+      {
+        "version": "3.1.2",
+        "title": "fish 3.1.2 (released April 29, 2020)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.1.2",
+        "prerelease": false,
+        "publishedAt": "2020-04-29T03:19:36Z"
+      },
+      {
+        "version": "3.1.1",
+        "title": "fish 3.1.1 (released April 27, 2020)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.1.1",
+        "prerelease": false,
+        "publishedAt": "2020-04-27T14:27:30Z"
+      },
+      {
+        "version": "3.1.0",
+        "title": "fish 3.1.0 (released February 12, 2020)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.1.0",
+        "prerelease": false,
+        "publishedAt": "2020-02-12T15:00:27Z"
+      },
+      {
+        "version": "3.1",
+        "title": "fish 3.1b1 (released January 26, 2020)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.1b1",
+        "prerelease": true,
+        "publishedAt": "2020-01-26T14:17:14Z"
+      },
+      {
+        "version": "3.0.2",
+        "title": "fish 3.0.2 (released February 19, 2019)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.0.2",
+        "prerelease": false,
+        "publishedAt": "2019-02-19T13:55:33Z"
+      },
+      {
+        "version": "3.0.1",
+        "title": "fish 3.0.1 (released February 11, 2019)",
+        "url": "https://github.com/fish-shell/fish-shell/releases/tag/3.0.1",
+        "prerelease": false,
+        "publishedAt": "2019-02-11T12:37:07Z"
+      }
+    ],
+    "lazygit": [
+      {
+        "version": "0.69.0",
+        "title": "v0.69.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-25T13:45:39Z"
+      },
+      {
+        "version": "0.68.0",
+        "title": "v0.68.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-12T15:26:25Z"
+      },
+      {
+        "version": "0.67.0",
+        "title": "v0.67.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-02T12:43:59Z"
+      },
+      {
+        "version": "0.66.3",
+        "title": "v0.66.3",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.3",
+        "prerelease": false,
+        "publishedAt": "2026-11-07T23:26:48Z"
+      },
+      {
+        "version": "0.66.2",
+        "title": "v0.66.2",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.2",
+        "prerelease": false,
+        "publishedAt": "2026-10-16T09:33:06Z"
+      },
+      {
+        "version": "0.66.1",
+        "title": "v0.66.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.1",
+        "prerelease": false,
+        "publishedAt": "2026-10-11T09:26:26Z"
+      },
+      {
+        "version": "0.66.0",
+        "title": "v0.66.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.0",
+        "prerelease": false,
+        "publishedAt": "2026-10-05T17:17:45Z"
+      },
+      {
+        "version": "0.65.1",
+        "title": "v0.65.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.65.1",
+        "prerelease": false,
+        "publishedAt": "2026-09-13T05:46:22Z"
+      },
+      {
+        "version": "0.65.0",
+        "title": "v0.65.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.65.0",
+        "prerelease": false,
+        "publishedAt": "2026-09-05T15:12:29Z"
+      },
+      {
+        "version": "0.64.1",
+        "title": "v0.64.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.64.1",
+        "prerelease": false,
+        "publishedAt": "2026-08-12T17:57:59Z"
+      },
+      {
+        "version": "0.64.0",
+        "title": "v0.64.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.64.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-04T07:31:26Z"
+      },
+      {
+        "version": "0.63.1",
+        "title": "v0.63.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.63.1",
+        "prerelease": false,
+        "publishedAt": "2026-07-15T11:39:25Z"
+      },
+      {
+        "version": "0.63.0",
+        "title": "v0.63.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.63.0",
+        "prerelease": false,
+        "publishedAt": "2026-07-04T12:50:57Z"
+      },
+      {
+        "version": "0.62.2",
+        "title": "v0.62.2",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.62.2",
+        "prerelease": false,
+        "publishedAt": "2026-06-04T07:01:01Z"
+      },
+      {
+        "version": "0.62.1",
+        "title": "v0.62.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.62.1",
+        "prerelease": false,
+        "publishedAt": "2026-05-28T17:55:11Z"
+      },
+      {
+        "version": "0.62.0",
+        "title": "v0.62.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.62.0",
+        "prerelease": false,
+        "publishedAt": "2026-05-26T20:37:17Z"
+      },
+      {
+        "version": "0.61.1",
+        "title": "v0.61.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.61.1",
+        "prerelease": false,
+        "publishedAt": "2026-04-13T20:10:26Z"
+      },
+      {
+        "version": "0.61.0",
+        "title": "v0.61.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.61.0",
+        "prerelease": false,
+        "publishedAt": "2026-04-06T17:44:25Z"
+      },
+      {
+        "version": "0.60.0",
+        "title": "v0.60.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.60.0",
+        "prerelease": false,
+        "publishedAt": "2026-03-09T19:57:44Z"
+      },
+      {
+        "version": "0.59.0",
+        "title": "v0.59.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.59.0",
+        "prerelease": false,
+        "publishedAt": "2026-02-07T08:40:22Z"
+      },
+      {
+        "version": "0.58.1",
+        "title": "v0.58.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.58.1",
+        "prerelease": false,
+        "publishedAt": "2026-01-12T19:53:07Z"
+      },
+      {
+        "version": "0.58.0",
+        "title": "v0.58.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.58.0",
+        "prerelease": false,
+        "publishedAt": "2026-01-03T19:32:16Z"
+      },
+      {
+        "version": "0.57.0",
+        "title": "v0.57.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.57.0",
+        "prerelease": false,
+        "publishedAt": "2025-12-06T13:08:04Z"
+      },
+      {
+        "version": "0.56.0",
+        "title": "v0.56.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.56.0",
+        "prerelease": false,
+        "publishedAt": "2025-11-01T09:49:19Z"
+      },
+      {
+        "version": "0.55.1",
+        "title": "v0.55.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.55.1",
+        "prerelease": false,
+        "publishedAt": "2025-09-17T18:48:13Z"
+      },
+      {
+        "version": "0.55.0",
+        "title": "v0.55.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.55.0",
+        "prerelease": false,
+        "publishedAt": "2025-09-06T08:25:00Z"
+      },
+      {
+        "version": "0.54.2",
+        "title": "v0.54.2",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.54.2",
+        "prerelease": false,
+        "publishedAt": "2025-08-11T16:28:54Z"
+      },
+      {
+        "version": "0.54.1",
+        "title": "v0.54.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.54.1",
+        "prerelease": false,
+        "publishedAt": "2025-08-06T11:41:15Z"
+      },
+      {
+        "version": "0.54.0",
+        "title": "v0.54.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.54.0",
+        "prerelease": false,
+        "publishedAt": "2025-08-02T08:29:01Z"
+      },
+      {
+        "version": "0.53.0",
+        "title": "v0.53.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.53.0",
+        "prerelease": false,
+        "publishedAt": "2025-07-05T02:37:55Z"
+      },
+      {
+        "version": "0.52.0",
+        "title": "v0.52.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.52.0",
+        "prerelease": false,
+        "publishedAt": "2025-06-07T02:38:07Z"
+      },
+      {
+        "version": "0.51.1",
+        "title": "v0.51.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.51.1",
+        "prerelease": false,
+        "publishedAt": "2025-05-23T10:40:27Z"
+      },
+      {
+        "version": "0.51.0",
+        "title": "v0.51.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.51.0",
+        "prerelease": false,
+        "publishedAt": "2025-05-22T13:04:31Z"
+      },
+      {
+        "version": "0.50.0",
+        "title": "v0.50.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.50.0",
+        "prerelease": false,
+        "publishedAt": "2025-05-03T02:35:51Z"
+      },
+      {
+        "version": "0.49.0",
+        "title": "v0.49.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.49.0",
+        "prerelease": false,
+        "publishedAt": "2025-04-14T08:36:01Z"
+      },
+      {
+        "version": "0.48.0",
+        "title": "v0.48.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.48.0",
+        "prerelease": false,
+        "publishedAt": "2025-03-01T02:35:06Z"
+      },
+      {
+        "version": "0.47.2",
+        "title": "v0.47.2",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.47.2",
+        "prerelease": false,
+        "publishedAt": "2025-02-25T11:28:56Z"
+      },
+      {
+        "version": "0.47.1",
+        "title": "v0.47.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.47.1",
+        "prerelease": false,
+        "publishedAt": "2025-02-22T11:37:50Z"
+      },
+      {
+        "version": "0.46.0",
+        "title": "v0.46.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.46.0",
+        "prerelease": false,
+        "publishedAt": "2025-02-15T04:56:31Z"
+      },
+      {
+        "version": "0.45.2",
+        "title": "v0.45.2",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.45.2",
+        "prerelease": false,
+        "publishedAt": "2025-01-17T13:42:08Z"
+      },
+      {
+        "version": "0.45.0",
+        "title": "v0.45.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.45.0",
+        "prerelease": false,
+        "publishedAt": "2025-01-11T04:10:48Z"
+      },
+      {
+        "version": "0.44.1",
+        "title": "v0.44.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.44.1",
+        "prerelease": false,
+        "publishedAt": "2024-09-18T10:55:50Z"
+      },
+      {
+        "version": "0.44.0",
+        "title": "v0.44.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.44.0",
+        "prerelease": false,
+        "publishedAt": "2024-09-07T02:26:07Z"
+      },
+      {
+        "version": "0.43.1",
+        "title": "v0.43.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.43.1",
+        "prerelease": false,
+        "publishedAt": "2024-07-13T10:28:56Z"
+      },
+      {
+        "version": "0.43.0",
+        "title": "v0.43.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.43.0",
+        "prerelease": false,
+        "publishedAt": "2024-07-13T05:39:38Z"
+      },
+      {
+        "version": "0.42.0",
+        "title": "v0.42.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.42.0",
+        "prerelease": false,
+        "publishedAt": "2024-05-19T10:15:02Z"
+      },
+      {
+        "version": "0.41.0",
+        "title": "v0.41.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.41.0",
+        "prerelease": false,
+        "publishedAt": "2024-03-23T09:14:14Z"
+      },
+      {
+        "version": "0.40.2",
+        "title": "v0.40.2",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.40.2",
+        "prerelease": false,
+        "publishedAt": "2023-08-07T14:12:54Z"
+      },
+      {
+        "version": "0.40.1",
+        "title": "v0.40.1",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.40.1",
+        "prerelease": false,
+        "publishedAt": "2023-08-07T12:56:56Z"
+      },
+      {
+        "version": "0.40.0",
+        "title": "v0.40.0",
+        "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.40.0",
+        "prerelease": false,
+        "publishedAt": "2023-08-05T06:27:59Z"
+      }
+    ],
+    "signal-desktop": [
+      {
+        "version": "8.40.0-beta.4",
+        "title": "v8.40.0-beta.4",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.40.0-beta.4",
+        "prerelease": true,
+        "publishedAt": "2026-12-18T22:37:51Z"
+      },
+      {
+        "version": "8.40.0-beta.3",
+        "title": "v8.40.0-beta.3",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.40.0-beta.3",
+        "prerelease": true,
+        "publishedAt": "2026-12-18T21:36:04Z"
+      },
+      {
+        "version": "8.40.0-beta.2",
+        "title": "v8.40.0-beta.2",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.40.0-beta.2",
+        "prerelease": true,
+        "publishedAt": "2026-12-18T16:48:02Z"
+      },
+      {
+        "version": "8.39.3",
+        "title": "v8.39.3",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-18T22:57:11Z"
+      },
+      {
+        "version": "8.39.2",
+        "title": "v8.39.2",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.2",
+        "prerelease": false,
+        "publishedAt": "2026-12-18T16:38:26Z"
+      },
+      {
+        "version": "8.40.0-beta.1",
+        "title": "v8.40.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.40.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-12-17T19:32:16Z"
+      },
+      {
+        "version": "8.39.1",
+        "title": "v8.39.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.1",
+        "prerelease": false,
+        "publishedAt": "2026-12-17T21:44:18Z"
+      },
+      {
+        "version": "8.39.0",
+        "title": "v8.39.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-17T18:53:25Z"
+      },
+      {
+        "version": "8.39.0-beta.1",
+        "title": "v8.39.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-12-10T22:17:34Z"
+      },
+      {
+        "version": "8.38.0",
+        "title": "v8.38.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.38.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-10T22:15:17Z"
+      },
+      {
+        "version": "8.38.0-beta.1",
+        "title": "v8.38.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.38.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-12-03T03:27:47Z"
+      },
+      {
+        "version": "8.37.0",
+        "title": "v8.37.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.37.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-03T02:29:01Z"
+      },
+      {
+        "version": "8.37.0-beta.1",
+        "title": "v8.37.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.37.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-11-19T15:25:56Z"
+      },
+      {
+        "version": "8.36.0",
+        "title": "v8.36.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.36.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-19T14:53:14Z"
+      },
+      {
+        "version": "8.36.0-beta.1",
+        "title": "v8.36.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.36.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-11-11T23:41:49Z"
+      },
+      {
+        "version": "8.35.0",
+        "title": "v8.35.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.35.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-11T23:24:02Z"
+      },
+      {
+        "version": "8.35.0-beta.1",
+        "title": "v8.35.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.35.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-11-05T16:08:27Z"
+      },
+      {
+        "version": "8.34.0",
+        "title": "v8.34.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.34.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-05T15:31:49Z"
+      },
+      {
+        "version": "8.34.0-beta.1",
+        "title": "v8.34.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.34.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-10-28T23:42:02Z"
+      },
+      {
+        "version": "8.33.0",
+        "title": "v8.33.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.33.0",
+        "prerelease": false,
+        "publishedAt": "2026-10-28T22:17:52Z"
+      },
+      {
+        "version": "8.33.0-beta.1",
+        "title": "v8.33.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.33.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-10-20T18:17:37Z"
+      },
+      {
+        "version": "8.32.0",
+        "title": "v8.32.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.32.0",
+        "prerelease": false,
+        "publishedAt": "2026-10-20T17:27:30Z"
+      },
+      {
+        "version": "8.32.0-beta.1",
+        "title": "v8.32.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.32.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-10-15T14:52:05Z"
+      },
+      {
+        "version": "8.31.0",
+        "title": "v8.31.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.31.0",
+        "prerelease": false,
+        "publishedAt": "2026-10-15T13:48:05Z"
+      },
+      {
+        "version": "8.31.0-beta.1",
+        "title": "v8.31.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.31.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-10-07T19:48:49Z"
+      },
+      {
+        "version": "8.30.0",
+        "title": "v8.30.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.30.0",
+        "prerelease": false,
+        "publishedAt": "2026-10-07T19:27:43Z"
+      },
+      {
+        "version": "8.30.0-beta.1",
+        "title": "v8.30.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.30.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-10-01T21:47:21Z"
+      },
+      {
+        "version": "8.29.0",
+        "title": "v8.29.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.29.0",
+        "prerelease": false,
+        "publishedAt": "2026-10-01T21:20:34Z"
+      },
+      {
+        "version": "8.29.0-beta.1",
+        "title": "v8.29.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.29.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-09-23T22:34:41Z"
+      },
+      {
+        "version": "8.28.0",
+        "title": "v8.28.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.28.0",
+        "prerelease": false,
+        "publishedAt": "2026-09-23T21:28:17Z"
+      },
+      {
+        "version": "8.28.0-beta.3",
+        "title": "v8.28.0-beta.3",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.28.0-beta.3",
+        "prerelease": true,
+        "publishedAt": "2026-09-14T17:25:51Z"
+      },
+      {
+        "version": "8.28.0-beta.2",
+        "title": "v8.28.0-beta.2",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.28.0-beta.2",
+        "prerelease": true,
+        "publishedAt": "2026-09-10T22:52:24Z"
+      },
+      {
+        "version": "8.28.0-beta.1",
+        "title": "v8.28.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.28.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-09-10T20:56:11Z"
+      },
+      {
+        "version": "8.27.0",
+        "title": "v8.27.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.27.0",
+        "prerelease": false,
+        "publishedAt": "2026-09-10T12:19:57Z"
+      },
+      {
+        "version": "8.27.0-beta.3",
+        "title": "v8.27.0-beta.3",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.27.0-beta.3",
+        "prerelease": true,
+        "publishedAt": "2026-09-03T21:17:15Z"
+      },
+      {
+        "version": "8.27.0-beta.2",
+        "title": "v8.27.0-beta.2",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.27.0-beta.2",
+        "prerelease": true,
+        "publishedAt": "2026-09-03T19:01:40Z"
+      },
+      {
+        "version": "8.27.0-beta.1",
+        "title": "v8.27.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.27.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-09-03T16:58:10Z"
+      },
+      {
+        "version": "8.26.0",
+        "title": "v8.26.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.26.0",
+        "prerelease": false,
+        "publishedAt": "2026-09-03T16:54:51Z"
+      },
+      {
+        "version": "8.26.0-beta.1",
+        "title": "v8.26.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.26.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-08-26T19:30:16Z"
+      },
+      {
+        "version": "8.25.0",
+        "title": "v8.25.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.25.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-26T17:43:39Z"
+      },
+      {
+        "version": "8.25.0-beta.2",
+        "title": "v8.25.0-beta.2",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.25.0-beta.2",
+        "prerelease": true,
+        "publishedAt": "2026-08-20T21:01:55Z"
+      },
+      {
+        "version": "8.24.1",
+        "title": "v8.24.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.24.1",
+        "prerelease": false,
+        "publishedAt": "2026-08-20T18:51:22Z"
+      },
+      {
+        "version": "8.25.0-beta.1",
+        "title": "v8.25.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.25.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-08-19T23:02:18Z"
+      },
+      {
+        "version": "8.24.0",
+        "title": "v8.24.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.24.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-19T22:16:55Z"
+      },
+      {
+        "version": "8.24.0-beta.1",
+        "title": "v8.24.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.24.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-08-13T17:58:06Z"
+      },
+      {
+        "version": "8.23.0",
+        "title": "v8.23.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.23.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-13T17:46:47Z"
+      },
+      {
+        "version": "8.23.0-beta.1",
+        "title": "v8.23.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.23.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-08-05T22:57:25Z"
+      },
+      {
+        "version": "8.22.0",
+        "title": "v8.22.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.22.0",
+        "prerelease": false,
+        "publishedAt": "2026-08-05T21:41:45Z"
+      },
+      {
+        "version": "8.22.0-beta.1",
+        "title": "v8.22.0-beta.1",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.22.0-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-07-30T14:27:09Z"
+      },
+      {
+        "version": "8.21.0",
+        "title": "v8.21.0",
+        "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.21.0",
+        "prerelease": false,
+        "publishedAt": "2026-07-30T13:52:17Z"
+      }
+    ],
+    "starlight": []
+  },
+  "events": [
+    {
+      "at": "2026-12-25T13:45:39Z",
+      "project": "lazygit",
+      "repo": "github",
+      "repoName": "GitHub Releases",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.69.0"
+    },
+    {
+      "at": "2026-12-23T15:19:22Z",
+      "project": "fish",
+      "repo": "ppa_ubuntu_22.04",
+      "repoName": "Ubuntu 22.04 PPA",
+      "name": "fish",
+      "from": null,
+      "to": "4.10.0"
+    },
+    {
+      "at": "2026-12-23T15:19:22Z",
+      "project": "fish",
+      "repo": "ppa_ubuntu_24.04",
+      "repoName": "Ubuntu 24.04 PPA",
+      "name": "fish",
+      "from": null,
+      "to": "4.10.0"
+    },
+    {
+      "at": "2026-12-23T15:19:22Z",
+      "project": "fish",
+      "repo": "ppa_ubuntu_26.04",
+      "repoName": "Ubuntu 26.04 PPA",
+      "name": "fish",
+      "from": null,
+      "to": "4.10.0"
+    },
+    {
+      "at": "2026-12-23T15:19:22Z",
+      "project": "fish",
+      "repo": "ppa_ubuntu_26.10",
+      "repoName": "Ubuntu 26.10 PPA",
+      "name": "fish",
+      "from": null,
+      "to": "4.10.0"
+    },
+    {
+      "at": "2026-12-21T16:58:55Z",
+      "project": "fish",
+      "repo": "github",
+      "repoName": "GitHub Releases",
+      "name": "fish-shell",
+      "from": null,
+      "to": "4.10.0"
+    },
+    {
+      "at": "2026-12-18T23:10:13Z",
+      "project": "signal-desktop",
+      "repo": "feed_updates.signal.org_macos",
+      "repoName": "updates.signal.org macOS",
+      "name": "signal-desktop-mac-x64",
+      "from": null,
+      "to": "8.39.3"
+    },
+    {
+      "at": "2026-12-18T23:07:58Z",
+      "project": "signal-desktop",
+      "repo": "feed_updates.signal.org_windows",
+      "repoName": "updates.signal.org Windows",
+      "name": "signal-desktop-win-x64",
+      "from": null,
+      "to": "8.39.3"
+    },
+    {
+      "at": "2026-12-18T23:02:28Z",
+      "project": "signal-desktop",
+      "repo": "feed_updates.signal.org_linux",
+      "repoName": "updates.signal.org Linux",
+      "name": "signal-desktop",
+      "from": null,
+      "to": "8.39.3"
+    },
+    {
+      "at": "2026-12-18T22:57:11Z",
+      "project": "signal-desktop",
+      "repo": "github",
+      "repoName": "GitHub Releases",
+      "name": "Signal-Desktop",
+      "from": null,
+      "to": "8.39.3"
+    },
+    {
+      "at": "2026-12-18T22:02:22Z",
+      "project": "bun",
+      "repo": "github",
+      "repoName": "GitHub Releases",
+      "name": "bun",
+      "from": null,
+      "to": "1.5.0"
+    },
+    {
+      "at": "2026-11-22T14:12:43Z",
+      "project": "antennapod",
+      "repo": "github",
+      "repoName": "GitHub Releases",
+      "name": "AntennaPod",
+      "from": null,
+      "to": "3.13.0"
+    },
+    {
+      "at": "2026-10-27T02:04:55Z",
+      "project": "bun",
+      "repo": "aur",
+      "repoName": "AUR",
+      "name": "bun-bin",
+      "from": null,
+      "to": "1.4.4"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_amazonlinux_2023",
+      "repoName": "Amazon Linux 2023 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_centos-stream_9",
+      "repoName": "CentOS Stream 9 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_centos-stream_10",
+      "repoName": "CentOS Stream 10 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_epel_10",
+      "repoName": "EPEL 10 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_fedora_43",
+      "repoName": "Fedora 43 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_fedora_44",
+      "repoName": "Fedora 44 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_fedora_45",
+      "repoName": "Fedora 45 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_fedora_rawhide",
+      "repoName": "Fedora Rawhide COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-10-17T11:31:01Z",
+      "project": "lazygit",
+      "repo": "copr_rocky_10",
+      "repoName": "Rocky Linux 10 COPR",
+      "name": "lazygit",
+      "from": null,
+      "to": "0.66.2"
+    },
+    {
+      "at": "2026-05-06T07:28:48Z",
+      "project": "fish",
+      "repo": "aur",
+      "repoName": "AUR",
+      "name": "fish-git",
+      "from": null,
+      "to": "4.7.0.r1.gfb29c85a6"
+    },
+    {
+      "at": "2025-10-03T09:20:22Z",
+      "project": "fish",
+      "repo": "ppa_ubuntu_20.04",
+      "repoName": "Ubuntu 20.04 PPA",
+      "name": "fish",
+      "from": null,
+      "to": "4.1.1"
+    },
+    {
+      "at": "2023-05-22T08:45:33Z",
+      "project": "lazygit",
+      "repo": "aur",
+      "repoName": "AUR",
+      "name": "lazygit-git",
+      "from": null,
+      "to": "0.38.2.r89.ec5075104"
+    }
+  ]
+}

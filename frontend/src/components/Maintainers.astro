@@ -1,0 +1,6 @@
+---
+import type { Maintainer } from '../lib/data'
+interface Props {people: Maintainer[]}
+const { people } = Astro.props
+---
+{people.length ? people.map(({ name, url }, index) => <>{index > 0 && ', '}<a href={url}>{name}</a></>) : '-'}

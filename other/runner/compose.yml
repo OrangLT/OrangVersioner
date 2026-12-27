@@ -1,0 +1,21 @@
+services:
+  runner:
+    build: .
+    restart: unless-stopped
+    environment:
+      REPOSITORY_URL: ${REPOSITORY_URL:-https://github.com/OrangLT/OrangVersioner}
+      RUNNER_LABEL: ${RUNNER_LABEL:-orangversioner}
+      RUNNER_TOKEN: ${RUNNER_TOKEN:-}
+    # no root powers
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    # stops fork bombs
+    pids_limit: 2048
+    mem_limit: 4g
+    volumes:
+      # keeps login after restart
+      - runner:/home/runner
+
+volumes:
+  runner:

@@ -1,0 +1,7 @@
+---
+import { projectPaths } from '../../../lib/data'
+import { link } from '../../../lib/url'
+export const getStaticPaths = projectPaths
+// versions tab is default
+return Astro.redirect(link(`/project/${Astro.params.name}/versions`))
+---

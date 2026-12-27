@@ -1,0 +1,80 @@
+---
+import '@fontsource-variable/mona-sans/wdth.css'
+import '@fontsource-variable/jetbrains-mono/wght.css'
+import '../styles/site.css'
+import { site } from '../lib/data'
+import { absolute, link } from '../lib/url'
+import theme from '../scripts/theme.js?raw'
+import Footer from '../components/Footer.astro'
+interface Props {
+  title: string
+  description: string
+  path: string
+  section?: string
+}
+const { title, description, path, section } = Astro.props
+// no name twice
+const fullTitle = title === site.name ? title : `${title} - ${site.name}`
+const pages = [
+  { path: '/', label: 'Projects' },
+  { path: '/repositories', label: 'Repositories' },
+]
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <script is:inline set:html={theme} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={absolute(path)} />
+    <meta property="og:image" content={absolute('/logo.png')} />
+    <link rel="canonical" href={absolute(path)} />
+    <link rel="stylesheet" href={link('/theme.css')} />
+    <link rel="icon" type="image/svg+xml" href={link('/logo.svg')} />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="container">
+        <a class="site-brand" href={link('/')}><img src={link('/logo.svg')} alt="" width="30" height="30" />{site.name}</a>
+        <nav aria-label="Main">
+          <ul class="nav">
+            {
+              pages.map((page) => (
+                <li class="nav-item">
+                  <a
+                    class:list={['nav-link', { active: page.label === section }]}
+                    href={link(page.path)}
+                    aria-current={page.label === section ? 'page' : undefined}
+                  >
+                    {page.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+        <div class="site-actions">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme" title="Switch color theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M9 7h6v2h2v6h-2v2H9v-2H7V9h2zM11 2h2v3h-2zM11 19h2v3h-2zM2 11h3v2H2zM19 11h3v2h-3zM4 4h2v2H4zM18 4h2v2h-2zM4 18h2v2H4zM18 18h2v2h-2z"></path></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M9 3h4v2h-2v2H9v6h2v2h2v2h6v-2h2v4h-2v2h-2v2H9v-2H7v-2H5v-2H3V9h2V7h2V5h2z"></path></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="content" class="container">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import '../scripts/site'
+    </script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+---
+import ProjectLayout from '../../../layouts/ProjectLayout.astro'
+import { projectPaths, unique, type Project } from '../../../lib/data'
+export const getStaticPaths = projectPaths
+interface Props {project: Project}
+const { project } = Astro.props
+const { packages } = project
+const people = [...new Map(packages.flatMap((pkg) => pkg.maintainers).map((person) => [person.name, person])).values()]
+  .sort((a, b) => a.name.localeCompare(b.name, 'en'))
+
+const sections: { title: string; items: { text: string; url?: string }[] }[] = [
+  { title: 'Newest version', items: [{ text: project.newest ?? '-' }] },
+  { title: 'Homepage', items: [{ text: project.homepage, url: project.homepage }] },
+  { title: 'Source code', items: [{ text: project.repository, url: project.repository }] },
+  { title: 'Package names', items: unique(packages.map((pkg) => pkg.name)).map((text) => ({ text })) },
+  { title: 'Maintainers', items: people.map(({ name, url }) => ({ text: name, url })) },
+  { title: 'Licenses', items: unique(packages.flatMap((pkg) => pkg.licenses)).map((text) => ({ text })) },
+  { title: 'Summaries', items: unique([project.summary, ...packages.map((pkg) => pkg.summary)]).map((text) => ({ text })) },
+]
+---
+
+<ProjectLayout project={project} tab="Information" description={`Information about ${project.title}: licenses, maintainers and package names`}>
+  <div class="information">
+    {
+      sections.map(({ title, items }) => (
+        <section>
+          <h2>{title}</h2>
+          {items.length ? (
+            <ul>
+              {items.map(({ text, url }) => (
+                <li>{url ? <a href={url}>{text}</a> : text}</li>
+              ))}
+            </ul>
+          ) : (
+            <p>-</p>
+          )}
+        </section>
+      ))
+    }
+  </div>
+</ProjectLayout>

@@ -1,0 +1,8 @@
+---
+interface Props {
+  from: string | null
+  to: string | null
+}
+const { from, to } = Astro.props
+---
+{to === null ? `${from} removed` : from === null ? to : <>{from} → <strong>{to}</strong></>}

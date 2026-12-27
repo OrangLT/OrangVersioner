@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro'
+import { link } from '../lib/url'
+---
+
+<Layout title="Page not found" description="This page does not exist" path="/404">
+  <div class="page-header">
+    <div>
+      <h1>Page not found</h1>
+    </div>
+  </div>
+  <p>There is no page at this address. <a href={link('/')}>Go to the project list</a>.</p>
+</Layout>
